@@ -1,6 +1,8 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
+    // Activa @Serializable, que usan las rutas tipadas (ui/navigation/Rutas.kt)
+    alias(libs.plugins.kotlin.serialization)
 }
 
 android {
@@ -45,7 +47,14 @@ dependencies {
     implementation(libs.androidx.compose.ui.tooling.preview)
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
+    // ViewModel para Compose
+    implementation(libs.androidx.lifecycle.viewmodel.compose)
+    // Navigation para Compose
+    implementation(libs.androidx.navigation.compose)
+    // Serialización
+    implementation(libs.kotlinx.serialization.json)
     implementation(libs.material)
+    // Iconos básicos de Material
     implementation("androidx.compose.material:material-icons-core:1.7.8")
 
     testImplementation(libs.junit)
