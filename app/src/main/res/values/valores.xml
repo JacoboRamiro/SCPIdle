@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Valores fijos del catálogo -->
+<resources>
+    <integer name="catalogo_max_autorizacion">5</integer>
+    <bool name="catalogo_mostrar_aviso">true</bool>
+    <integer-array name="catalogo_niveles">
+        <item>1</item>
+        <item>5</item>
+        <item>10</item>
+    </integer-array>
+</resources>

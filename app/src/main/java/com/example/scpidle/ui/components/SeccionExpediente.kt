@@ -14,6 +14,7 @@ import com.example.scpidle.ui.theme.SCPIdleTheme
 
 @Composable
 fun SeccionExpediente(titulo: String, texto: String, modifier: Modifier = Modifier) {
+    // La Card ya coge el color de fondo del tema
     Card(modifier = modifier.fillMaxWidth()) {
         Column(modifier = Modifier.padding(16.dp)) {
             Text(text = titulo, style = MaterialTheme.typography.titleMedium)

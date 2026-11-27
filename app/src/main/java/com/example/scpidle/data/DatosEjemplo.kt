@@ -4,9 +4,8 @@ import com.example.scpidle.data.model.Entidad
 import com.example.scpidle.data.model.Skill
 import com.example.scpidle.data.model.Vida
 
-// Datos fijos para ver las pantallas mientras no hay persistencia (tema 4)
-// ni descarga de expedientes (tema 5)
 object DatosEjemplo {
+    // nombre, nivel, experiencia y experiencia para el siguiente nivel
     val skills = listOf(
         Skill("Percepción", 4, 120, 200),
         Skill("Conocimiento", 2, 30, 100),
@@ -20,6 +19,7 @@ object DatosEjemplo {
         Vida(10, "29/09/2026", 6, "SCP-173", "Reparar")
     )
 
+    // Con nombre porque casi todos los campos son String y es fácil liarse de orden
     val entidad = Entidad(
         codigo = "SCP-173",
         nombre = "La Escultura",

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Medidas que se repiten en varias pantallas -->
+<resources>
+    <dimen name="margen_pantalla">16dp</dimen>
+    <dimen name="separacion_elementos">8dp</dimen>
+    <dimen name="catalogo_alto_franja">56dp</dimen>
+</resources>

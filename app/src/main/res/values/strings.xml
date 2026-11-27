@@ -1,4 +1,124 @@
 <resources>
     <string name="app_name">SCP Idle</string>
     <string name="title_activity_main">MainActivity</string>
+
+    <!-- Scaffold único: barras y botón flotante (ui/ScpIdleApp.kt) -->
+    <string name="nav_habilidades">Habilidades</string>
+    <string name="nav_vidas">Vidas</string>
+    <string name="accion_ajustes">Ajustes</string>
+    <string name="accion_volver">Volver</string>
+    <string name="accion_nueva_vida">Nueva vida</string>
+    <string name="accion_menu">Abrir menú</string>
+    <string name="snackbar_vida_empezada">Vida empezada: %1$s</string>
+
+    <!-- Buscador del listado (ui/components/Buscador.kt) -->
+    <string name="buscador_pista">Buscar…</string>
+    <string name="buscador_borrar">Borrar búsqueda</string>
+    <string name="buscador_sin_resultados">No hay resultados para «%1$s»</string>
+
+    <!-- Plurales: "1 vida" / "3 vidas" -->
+    <plurals name="skills_total">
+        <item quantity="one">%1$d habilidad</item>
+        <item quantity="many">%1$d habilidades</item>
+        <item quantity="other">%1$d habilidades</item>
+    </plurals>
+    <plurals name="vidas_total">
+        <item quantity="one">%1$d vida</item>
+        <item quantity="many">%1$d vidas</item>
+        <item quantity="other">%1$d vidas</item>
+    </plurals>
+
+    <!-- Componentes de habilidades y vidas (ui/components) -->
+    <string name="skill_nivel">Nivel %1$d</string>
+    <string name="skill_nombre_nivel">%1$s · nivel %2$d</string>
+    <string name="skill_experiencia">%1$d / %2$d xp</string>
+    <string name="vida_titulo">Vida %1$d · %2$s</string>
+    <string name="vida_turnos">%1$d turnos</string>
+
+    <!-- Inicio antiguo (ui/pages/InicioPage.kt) -->
+    <string name="inicio_ultimas_vidas">Últimas vidas</string>
+
+    <!-- Detalle del expediente (ui/pages/ExpedientePage.kt) -->
+    <string name="expediente_nombre_clase">%1$s · Clase %2$s</string>
+    <string name="expediente_contencion">Procedimientos de contención</string>
+    <string name="expediente_descripcion">Descripción</string>
+    <string name="expediente_autor">Autor original: %1$s</string>
+    <string name="expediente_no_encontrado">No se ha encontrado el expediente %1$s</string>
+
+    <!-- Formulario de nueva vida (ui/pages/FormularioPage.kt) -->
+    <string name="formulario_titulo">Nueva vida</string>
+    <string name="formulario_nombre">Nombre del guardia</string>
+    <string name="formulario_nombre_error">Escribe un nombre para empezar</string>
+    <string name="formulario_notas">Notas (opcional)</string>
+    <string name="formulario_sonido">Sonido de alarma</string>
+    <string name="formulario_dificultad">Dificultad</string>
+    <string name="formulario_empezar">Empezar vida</string>
+    <string name="formulario_cancelar">Cancelar</string>
+    <!-- FormularioViewModel guarda la posición (0, 1, 2) -->
+    <string-array name="dificultades">
+        <item>Fácil</item>
+        <item>Normal</item>
+        <item>Difícil</item>
+    </string-array>
+
+    <!-- Catálogo de componentes (ui/pages/CatalogoPage.kt) -->
+    <string name="nav_catalogo">Catálogo de componentes</string>
+    <string name="catalogo_seccion_texto">Registro de contenciones (texto y botones)</string>
+    <string name="catalogo_texto_grande">Asegurar. Contener. Proteger.</string>
+    <string name="catalogo_boton_relleno">Contener</string>
+    <string name="catalogo_boton_borde">Archivar</string>
+    <string name="catalogo_boton_texto">Reiniciar</string>
+    <string name="catalogo_contadores">Contenciones: %1$d · Archivadas: %2$d</string>
+    <string name="catalogo_contadores_ayuda">Al girar el móvil, las contenciones vuelven a 0 y las archivadas se conservan.</string>
+    <string name="catalogo_seccion_campo">Consultar expediente (campo de texto)</string>
+    <string name="catalogo_campo">Código de la entidad</string>
+    <string name="catalogo_campo_ayuda">Con un código escrito, el botón atrás lo borra en vez de salir.</string>
+    <string name="catalogo_seccion_checkbox">Alertas (casilla)</string>
+    <string name="catalogo_checkbox">Recibir alertas de brecha de contención</string>
+    <string name="catalogo_seccion_imagen">Cabecera del expediente (imagen y Box)</string>
+    <string name="catalogo_imagen">Logo de la app</string>
+    <string name="catalogo_etiqueta_nuevo">Nuevo</string>
+    <string name="imagen_de_cabecera">Imagen de cabecera</string>
+    <string name="cabecera_favorito">Favorito</string>
+    <string name="cabecera_compartir">Compartir</string>
+    <string name="catalogo_seccion_progreso">Entrenamiento en curso (progreso)</string>
+    <string name="catalogo_seccion_filtros">Clases de objeto (LazyRow)</string>
+    <string name="catalogo_filtro_elegido">Clase elegida: %1$s</string>
+    <string-array name="catalogo_categorias">
+        <item>Todas</item>
+        <item>Safe</item>
+        <item>Euclid</item>
+        <item>Keter</item>
+        <item>Thaumiel</item>
+    </string-array>
+    <string name="catalogo_seccion_lista">Habilidades del guardia (ListItem)</string>
+    <string name="catalogo_seccion_card">Aviso de seguridad (Card)</string>
+    <string name="catalogo_card_texto">SCP-173 no se mueve mientras se le observa. No apartes la vista y no parpadees sin avisar.</string>
+    <string name="catalogo_seccion_intents">Contactar con la Fundación (Intents)</string>
+    <string name="catalogo_correo">Informe</string>
+    <string name="catalogo_web">Wiki SCP</string>
+    <string name="catalogo_correo_asunto">Informe de incidente · SCP Idle</string>
+    <string name="catalogo_correo_texto">Informo de un incidente en el sitio de contención.</string>
+
+    <string name="catalogo_seccion_recursos">Protocolo del sitio (recursos de res/values)</string>
+    <string name="catalogo_franja">NIVEL DE AMENAZA: AMARILLO</string>
+    <string name="catalogo_aviso">Acceso restringido al personal autorizado.</string>
+    <string name="catalogo_maximo">Nivel de autorización máximo: %1$d</string>
+    <string name="catalogo_niveles">Niveles de habilidad con recompensa: %1$s</string>
+    <string name="catalogo_quitar">Quitar</string>
+    <string name="catalogo_anyadir">Añadir</string>
+    <plurals name="catalogo_informes">
+        <item quantity="one">%1$d informe pendiente</item>
+        <item quantity="many">%1$d informes pendientes</item>
+        <item quantity="other">%1$d informes pendientes</item>
+    </plurals>
+    <string name="catalogo_boton_toast">Enviar alerta</string>
+    <string name="catalogo_toast_texto">Alerta enviada a todo el personal del sitio</string>
+
+    <!-- Intents (ui/navigation/Intents.kt) -->
+    <string name="intent_sin_app">No hay ninguna app para abrir esto</string>
+
+    <!-- Subgrafo de ejemplo (ui/navigation/OpcionesNavegacion.kt) -->
+    <string name="ejemplo_siguiente">Siguiente</string>
+    <string name="ejemplo_terminar">Terminar</string>
 </resources>

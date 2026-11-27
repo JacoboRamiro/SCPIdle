@@ -11,32 +11,42 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import com.example.scpidle.R
 import com.example.scpidle.data.model.Skill
 import com.example.scpidle.ui.theme.SCPIdleTheme
 
 @Composable
-fun TarjetaSkill(skill: Skill, modifier: Modifier = Modifier) {
-    Card(modifier = modifier.fillMaxWidth()) {
+fun TarjetaSkill(skill: Skill, modifier: Modifier = Modifier, onClick: () -> Unit = {}) {
+    // Card con onClick: toda la tarjeta es pulsable y TalkBack la lee como botón
+    Card(onClick = onClick, modifier = modifier.fillMaxWidth()) {
         Column(modifier = Modifier.padding(16.dp)) {
+            // Fila superior: nombre a la izquierda y nivel a la derecha (SpaceBetween)
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceBetween
             ) {
                 Text(text = skill.nombre, style = MaterialTheme.typography.titleMedium)
                 Text(
-                    text = "Nivel ${skill.nivel}",
+                    text = stringResource(R.string.skill_nivel, skill.nivel),
                     style = MaterialTheme.typography.bodyMedium,
+                    // Texto secundario, más apagado
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
+
             LinearProgressIndicator(
                 progress = { skill.experiencia.toFloat() / skill.experienciaSiguienteNivel },
                 modifier = Modifier.fillMaxWidth().padding(top = 8.dp)
             )
             Text(
-                text = "${skill.experiencia} / ${skill.experienciaSiguienteNivel} xp",
+                text = stringResource(
+                    R.string.skill_experiencia,
+                    skill.experiencia,
+                    skill.experienciaSiguienteNivel
+                ),
                 style = MaterialTheme.typography.bodySmall,
                 modifier = Modifier.padding(top = 4.dp)
             )
